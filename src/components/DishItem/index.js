@@ -53,50 +53,50 @@ class DishItem extends Component {
           }
 
           return (
-            <div className="dish-item-bg-container">
-              <div className="first-container">
+            <div className='dish-item-bg-container'>
+              <div className='first-container'>
                 <div className={`${dotBorderStyle}`}>
                   <p className={`${dotParaStyle}`} />
                 </div>
               </div>
-              <div className="description-container">
-                <h1 className="dish-item-heading">{dishName}</h1>
+              <div className='description-container'>
+                <h1 className='dish-item-heading'>{dishName}</h1>
                 <p>
                   {dishCurrency} {dishPrice}
                 </p>
-                <div className="dish-details-container">
-                  <p className="dish-description">{dishDescription}</p>
-                  <p className="dish-calories">{dishCalories} calories</p>
+                <div className='dish-details-container'>
+                  <p className='dish-description'>{dishDescription}</p>
+                  <p className='dish-calories'>{dishCalories} calories</p>
                 </div>
                 {dishAvailability && (
-                  <div className="increment-decrement-container">
-                    <button onClick={onDecrement} className="button">
+                  <div className='increment-decrement-container'>
+                    <button onClick={onDecrement} className='button'>
                       -
                     </button>
                     <p>{count}</p>
-                    <button onClick={onIncrement} className="button">
+                    <button onClick={onIncrement} className='button'>
                       +
                     </button>
                   </div>
                 )}
                 {!dishAvailability && (
-                  <p className="dish-not-available-style">Not available</p>
+                  <p className='dish-not-available-style'>Not available</p>
                 )}
                 {dishAvailability && addonCat.length > 0 && (
-                  <p className="dish-available-style">
+                  <p className='dish-available-style'>
                     Customizations available
                   </p>
                 )}
                 {dishAvailability && count > 0 && (
                   <button
-                    className="add-to-cart-btn"
+                    className='add-to-cart-btn'
                     onClick={onClickAddToCart}
                   >
                     ADD TO CART
                   </button>
                 )}
               </div>
-              <img src={dishImage} className="dish-image" />
+              <img src={dishImage} className='dish-image' />
             </div>
           )
         }}
